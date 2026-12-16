@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091929">
+  <title>クリスマスまでに…AI、はじめませんか？｜SNOW CUT!</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23ef4235'/%3E%3Cpath fill='%23fff6e2' d='M17 11L37 24L17 37Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./setup.js"></script>
+  <script defer src="./page.js"></script>
+</head>
+<body id="top">
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8.1" y="8" width="12.5" height="13" rx="2.4"/><path d="M4 15.5Q2.9 15 3 13V5.3Q3 3 5.3 3H13Q15 3 15.5 4.3"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3V20M5 13L12 20L19 13"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12L9 17L20 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6.2 3.8Q6.2 1.4 8.4 2.7L22 10.8Q24 12 22 13.2L8.4 21.3Q6.2 22.6 6.2 20.2Z" fill="currentColor"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 28 24"><path fill="currentColor" d="M1 9Q1 8 2 8H6L11 4Q12 3 12 5V19Q12 21 11 20L6 16H2Q1 16 1 15Z"/><path d="M16 7Q21 12 16 17M20 3.4Q28 12 20 20.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 5L19 19M19 5L5 19"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13.5 9.6 14 10 24 12C14 14 13.5 14.4 12 24C10.5 14.4 10 14 0 12C10 10 10.5 9.6 12 0Z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 40 40"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="2.8"><path id="branch" d="M20 2V38M15 6L20 11L25 6M15 34L20 29L25 34"/><use href="#branch" transform="rotate(60 20 20)"/><use href="#branch" transform="rotate(-60 20 20)"/></g></symbol>
+    <symbol id="i-laurel" viewBox="0 0 56 102"><g fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.9" d="M51 99C14 80 6 46 27 11"/><path id="leaf" d="M0 0Q-9 -8 -3 -20Q5 -9 0 0"/><use href="#leaf" transform="translate(23 18) rotate(40)"/><use href="#leaf" transform="translate(18 31) rotate(-6)"/><use href="#leaf" transform="translate(18 35) rotate(63)"/><use href="#leaf" transform="translate(15 46) rotate(-22)"/><use href="#leaf" transform="translate(16 50) rotate(58)"/><use href="#leaf" transform="translate(17 61) rotate(-31)"/><use href="#leaf" transform="translate(19 64) rotate(38)"/><use href="#leaf" transform="translate(24 76) rotate(-43)"/><use href="#leaf" transform="translate(27 78) rotate(20)"/><use href="#leaf" transform="translate(38 90) rotate(-55)"/><use href="#leaf" transform="translate(40 90) rotate(2)"/></g></symbol>
+  </svg>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <picture class="hero-art">
+        <source media="(max-width: 760px)" srcset="./studio-mobile.webp">
+        <img src="./studio.webp" alt="赤いニット帽にヘッドホンの雪だるま。編集室で映像を編集中。" width="2688" height="1512" fetchpriority="high">
+      </picture>
+      <canvas aria-hidden="true" class="snow"></canvas>
+      <header class="mast">
+        <a class="brand" href="#top" aria-label="SNOW CUT! トップ"><img alt="SNOW CUT!" src="./logo.svg" width="272" height="58"></a>
+        <nav aria-label="ページ内メニュー">
+          <a href="#check" class="nav-about">連絡チェックとは</a>
+          <a href="#start">始め方</a>
+          <a href="#reply" class="nav-reply">返信する<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </nav>
+      </header>
+      <div class="pitch">
+        <p class="address"><svg aria-hidden="true"><use href="#i-star"/></svg>動画チームのみなさんへ<svg aria-hidden="true"><use href="#i-star"/></svg></p>
+        <h1 id="headline"><span class="sr">クリスマスまでに…AI、はじめませんか？</span><img alt="" src="./title.webp" width="2520" height="730"></h1>
+        <p class="byline">映像も、音楽も、このページも。<br class="narrow">ぜんぶAIでつくりました。</p>
+        <div class="play-row">
+          <a class="play pill" id="play" href="./snow-cut.mp4" aria-haspopup="dialog" aria-label="音声付きで本編を再生 44秒">
+            <svg aria-hidden="true"><use href="#i-play"/></svg><span>本編を再生</span><span class="duration">00:44</span>
+          </a>
+          <span class="audio-note"><svg aria-hidden="true"><use href="#i-sound"/></svg>音が出ます</span>
+        </div>
+      </div>
+      <a class="scroll" href="#trailer" aria-label="続きを見る"><svg aria-hidden="true"><use href="#i-arrow"/></svg>SCROLL</a>
+    </section>
+
+    <aside class="promo" id="trailer" aria-label="ジョークの映画予告と、三省堂「今年の新語2026」の大賞">
+      <div class="promo-inner">
+        <div class="prophecy">
+          <span><svg aria-hidden="true"><use href="#i-star"/></svg> 予告編風ジョーク <svg aria-hidden="true"><use href="#i-star"/></svg></span>
+          <strong>2027年、<wbr>シンギュラリティ迫る</strong>
+          <small>書き出しを待ってる間に、未来が先に納品されちまうぞ！</small>
+        </div>
+        <div class="prize">
+          <svg aria-hidden="true"><use href="#i-laurel"/></svg>
+          <div><span>三省堂「今年の新語2026」大賞</span><strong>ギュられる</strong><small>AIに仕事を奪われること。</small></div>
+          <svg aria-hidden="true"><use href="#i-laurel"/></svg>
+        </div>
+      </div>
+    </aside>
+
+    <div class="paper">
+      <section id="check" class="scene about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="label"><svg aria-hidden="true"><use href="#i-snow"/></svg>連絡チェックとは</p>
+          <h2 id="about-title">お願いは、<br><em>連絡チェック</em>だけ。</h2>
+          <p class="lead">「あの修正、返事したっけ？」<br>そんなときは、Claude Code に<br><b>「Chatwork 見て」</b>と送ってみてください。</p>
+          <p>自分が未返信の連絡、相手の返事待ち、<wbr><span class="keep">自分のタスクをまとめてくれます。</span></p>
+          <ul class="facts">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Chatwork を読むだけ。<br class="tiny">勝手に返信しません。</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>毎朝決まった時刻に、<wbr><span class="keep">自動でまとめることもできます。</span></span></li>
+          </ul>
+        </div>
+        <figure class="monitor">
+          <img src="./monitor.webp" width="1120" height="958" alt="" loading="lazy">
+          <figcaption class="readout">
+            <div class="prompt"><span aria-hidden="true">›</span> Chatwork 見て<i aria-hidden="true"></i></div>
+            <dl>
+              <div><dt>自分が未返信</dt><dd>雪の量について</dd></div>
+              <div><dt>相手の返事待ち</dt><dd>テロップの確認</dd></div>
+              <div><dt>自分のタスク</dt><dd>BGMの差し替え</dd></div>
+            </dl>
+            <span class="sample">連絡チェックの表示例</span>
+          </figcaption>
+          <svg class="twinkle" aria-hidden="true"><use href="#i-star"/></svg>
+          <svg class="twinkle two" aria-hidden="true"><use href="#i-star"/></svg>
+        </figure>
+      </section>
+
+      <section id="start" class="scene how" aria-labelledby="how-title">
+        <div class="how-intro">
+          <p class="label"><svg aria-hidden="true"><use href="#i-snow"/></svg>Claude Code</p>
+          <h2 id="how-title">始め方は<em>3ステップ。</em></h2>
+          <figure><img width="1152" height="814" src="./slate.webp" loading="lazy" alt=""></figure>
+        </div>
+        <ol class="steps">
+          <li>
+            <div><h3>Claude のアプリを入れる</h3>
+              <p><span class="keep">Claude Pro のアカウントで</span><span class="keep">ログインして、</span><br class="wide"><span class="keep">「Code」タブを開きます。</span></p>
+              <p class="note">Pro がまだの方は<span class="keep">経費で申請してください。</span><br>連絡チェックだけなら、<span class="keep">GitHub のアカウントは不要です。</span></p>
+            </div>
+          </li>
+          <li>
+            <div><h3>設定プロンプトを貼る</h3>
+              <p>下のボタンでコピーして、<wbr><span class="keep">「Code」タブに貼り付けて送ります。</span></p>
+              <button type="button" class="pill copy setup" data-copy="setup"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>設定プロンプトをコピー</span></button>
+            </div>
+          </li>
+          <li>
+            <div><h3>「Chatwork 見て」と送る</h3><p>Claude Code に<span class="keep">このひと言を送れば、</span><span class="keep">連絡チェックが始まります。</span></p></div>
+          </li>
+        </ol>
+      </section>
+    </div>
+
+    <section id="reply" class="closing" aria-labelledby="reply-title">
+      <img class="bye" width="1408" height="1197" src="./reply.webp" alt="笑顔で手を振る雪だるま" loading="lazy">
+      <canvas aria-hidden="true" class="snow"></canvas>
+      <div class="closing-copy">
+        <p class="address"><svg aria-hidden="true"><use href="#i-star"/></svg>動画チームのみなさんへ<svg aria-hidden="true"><use href="#i-star"/></svg></p>
+        <h2 id="reply-title">連絡チェックだけなら、<br><em>やってみる？</em></h2>
+        <p>そう思ったら、このひと言をコピーして<br>Chatwork の案内に返信してください。</p>
+        <button class="pill copy answer" type="button" data-copy="reply"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>「やります！」をコピー</span></button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <img class="brand" src="./logo.svg" alt="SNOW CUT!" width="272" height="58">
+    <a href="#top">トップへ<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </footer>
+  <div class="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog class="cinema" aria-label="SNOW CUT! 本編">
+    <div class="theater">
+      <div class="bar">
+        <img alt="SNOW CUT!" src="./logo.svg" width="272" height="58">
+        <span class="time" aria-hidden="true">00:00:00:00</span>
+        <button type="button" class="exit" aria-label="動画を閉じる"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <video src="./snow-cut.mp4" width="1920" height="1080" playsinline controls autofocus preload="none" aria-label="雪だるまの連絡チェック、44秒の短編" aria-describedby="synopsis"></video>
+      <p id="synopsis" class="sr">「雪、もう少し足せます？」という修正で、編集室は雪まみれ。返信したかどうか思い出せず、大慌て。三省堂「今年の新語2026」大賞の「ギュられる」（AIに仕事を奪われること）が紹介され、カチンコの音とともに「CUT! AIよ、奪うな。手伝え！」。雪だるまが Claude Code に「Chatwork 見て」と送ります。未返信、相手の返事待ち、自分のタスクが整理され、雪だるまが自分で返信。そこに届いたメッセージは「やっぱり、初稿で！」。</p>
+      <div class="filmnav">
+        <a href="#check" data-film-link>連絡チェックとは<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#reply" class="next" data-film-link>返信する<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <div class="finish">
+          <span class="finish-note">Chatwork の案内に貼って返信してください。</span>
+          <button class="pill copy last-copy" type="button" data-copy="reply" aria-live="polite"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>「やります！」をコピー</span></button>
+        </div>
+      </div>
+      <p class="play-error" role="alert" hidden>再生できない場合は<a href="./snow-cut.mp4">動画ファイルを開く</a></p>
+    </div>
+  </dialog>
+  <dialog class="manual" aria-labelledby="manual-title">
+    <h2 id="manual-title">テキストを選択しました</h2>
+    <p>このブラウザでは自動コピーができませんでした。選択した文字をコピーしてください。</p>
+    <textarea readonly aria-label="コピーする内容"></textarea>
+    <button type="button" class="pill">閉じる</button>
+  </dialog>
+</body>
+</html>
